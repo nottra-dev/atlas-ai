@@ -415,3 +415,7 @@ Vedi [REVIEW.md](REVIEW.md) per l'audit completo, le correzioni fatte e le racco
 **Ti è utile?** Lascia una ⭐ al repository: aiuta altre famiglie a trovarlo e
 mantiene visibile il progetto open source. Non ci sono sponsorizzazioni né dati
 venduti a terzi.
+
+---
+
+Built by [Nottra](https://nottra.netlify.app) — self-hosted web apps and small AI tools, open source.

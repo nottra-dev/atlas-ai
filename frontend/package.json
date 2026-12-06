@@ -1,6 +1,7 @@
 {
   "name": "frontend",
   "version": "3.4.0",
+  "author": "Nottra",
   "main": "expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
