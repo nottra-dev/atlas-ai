@@ -418,4 +418,4 @@ venduti a terzi.
 
 ---
 
-Built by [Nottra](https://nottra.netlify.app) — self-hosted web apps and small AI tools, open source.
+Built by [Nottra](https://nottra-portfolio.vercel.app) — self-hosted web apps and small AI tools, open source.
