@@ -400,6 +400,7 @@ atlas-ai/
 - **Matrice funzionalità e prerequisiti**: [`docs/FEATURES.md`](docs/FEATURES.md).
 - **Roadmap pubblica**: [`docs/ROADMAP.md`](docs/ROADMAP.md) (fatto, parziale, mancante).
 - **Sempre online gratis**: [`docs/DEPLOY_FREE.md`](docs/DEPLOY_FREE.md) (Oracle Always Free + Tailscale Funnel).
+- **Deploy completo** (backend, app, controlli): [`docs/deploy.md`](docs/deploy.md).
 - **Media**: screenshot in [`screenshots/`](screenshots/) e video demo in [`media/atlas-ai-demo.mp4`](media/atlas-ai-demo.mp4).
 
 ## 💸 Costi
